@@ -64,5 +64,137 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Magpie Capital is a company surfaced via the API Evangelist harvest backlog (source: mcp-registry) and added to the network as a stub for full-pipeline profiling.
-- https://magpie.capital/
+Magpie Capital is a permissionless lending protocol on Solana. Borrowers pledge memecoins, tokenized stocks and RWAs, or tokenized collectibles as collateral and receive SOL on fixed terms with no margin calls, building an on-chain credit score as they repay. Its V4 pools let borrowers arm take-profit ladders and stop-losses on the collateral itself while the loan stays active. AI agents are served through x402 payment-gated APIs and MCP servers published on GitHub and npm.
+
+**Areas:** Company · Solana · Lending · DeFi · Crypto · x402 · MCP · AI Agents
+
+## Magpie Capital on APIs.io
+
+Everything profiled for Magpie Capital is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/magpie-capital/](https://apis.io/providers/magpie-capital/)** — or go straight to one of the APIs or properties below.
+
+### APIs (10)
+
+- [Magpie Capital Agent API](https://apis.io/apis/magpie-capital/magpie-capital-agent-api/) — The Agent API from Magpie Capital, for agent.
+- [Magpie Capital Collateral API](https://apis.io/apis/magpie-capital/magpie-capital-collateral-api/) — The Collateral API from Magpie Capital, for collateral.
+- [Magpie Capital Credit Score API](https://apis.io/apis/magpie-capital/magpie-capital-credit-score-api/) — The Credit Score API from Magpie Capital, for credit score.
+- [Magpie Capital Loan API](https://apis.io/apis/magpie-capital/magpie-capital-loan-api/) — The Loan API from Magpie Capital, for loan.
+- [Magpie Capital Markets API](https://apis.io/apis/magpie-capital/magpie-capital-markets-api/) — The Markets API from Magpie Capital, for markets.
+- [Magpie Capital Pool API](https://apis.io/apis/magpie-capital/magpie-capital-pool-api/) — The Pool API from Magpie Capital, for pool.
+- [Magpie Capital Pools API](https://apis.io/apis/magpie-capital/magpie-capital-pools-api/) — The Pools API from Magpie Capital, for pools.
+- [Magpie Capital Simulate Borrow API](https://apis.io/apis/magpie-capital/magpie-capital-simulate-borrow-api/) — The Simulate Borrow API from Magpie Capital, for simulate borrow.
+- [Magpie Capital Tiers API](https://apis.io/apis/magpie-capital/magpie-capital-tiers-api/) — The Tiers API from Magpie Capital, for tiers.
+- [Magpie Capital Wallet API](https://apis.io/apis/magpie-capital/magpie-capital-wallet-api/) — The Wallet API from Magpie Capital, for wallet.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [Magpie Capital Agentic Access](https://apis.io/agentic-access/magpie-capital/magpie-capital-agentic-access/)
+
+#### Overlays (1)
+
+OpenAPI overlays, including conversational phrasing for each operation.
+
+- [Magpie Capital X402 Overlay](https://apis.io/overlays/magpie-capital/magpie-capital-x402-overlay/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Magpie Capital API Rules](https://apis.io/rules/magpie-capital/magpie-capital-rules/)
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Magpie Capital Authentication](https://apis.io/security/magpie-capital/magpie-capital-authentication/)
+- [Magpie Capital Domain Security](https://apis.io/security/magpie-capital/magpie-capital-domain-security/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [Magpie Capital Plans Pricing](https://apis.io/plans/magpie-capital/magpie-capital-plans-pricing/)
+
+#### Rate limits (1)
+
+Published request limits.
+
+- [Magpie Capital Rate Limits](https://apis.io/rate-limits/magpie-capital/magpie-capital-rate-limits/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://magpie.capital/)
+- [GitHub](https://github.com/magpiecapital)
+
+## API Evangelist rating
+
+**Kin Score 38.8** — thin · rubric 0.42.1 · scored 2026-12-29
+
+| Facet | Score |
+|---|---|
+| Discoverability | 65.0 |
+| Contract quality | 48.1 |
+| Contract governance | 65.5 |
+| Operational transparency | 21.9 |
+| Developer ergonomics | 27.9 |
+| Access clarity | 23.0 |
+
+**Agent readiness 31.3** — agent-ready
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | bearer (partial credit) |
+| Idempotency | — |
+| Error Semantics | documented (partial credit) |
+| OpenAPI Examples | — |
+| Rate Limit Signal | documented (partial credit) |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+| Oss Agent Tooling | na |
+| Cli | na |
+| Oss License Coverage | na |
+| Usage API | na |
+| MCP Registry Listing | na |
+| Model Metadata | na |
+
+**Regulatory alignment 11.3** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/magpie-capital/](https://apis.io/providers/magpie-capital/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Magpie Capital: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/magpie-capital/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
